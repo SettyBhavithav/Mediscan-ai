@@ -124,7 +124,7 @@ export function Disclaimer() {
 
 export function ApiErrorBox({ error }) {
   if (!error) return null
-  const offline = error.status === 0
+  const offline = error.status === 0 && !import.meta.env.VITE_API_URL // the terminal hint only makes sense locally
   return (
     <motion.div className="alert error" role="alert" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
       <InfoIcon />

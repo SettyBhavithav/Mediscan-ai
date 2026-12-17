@@ -9,7 +9,9 @@ export default defineConfig({
       // link previews need absolute image URLs: set VITE_SITE_URL=https://your-domain when building
       name: 'absolute-og-urls',
       transformIndexHtml(html) {
-        const site = (process.env.VITE_SITE_URL || '').replace(/\/$/, '')
+        // VITE_SITE_URL if set, otherwise Vercel's own production address (a system variable available at build time)
+        const auto = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : ''
+        const site = (process.env.VITE_SITE_URL || auto).replace(/\/$/, '')
         if (!site) return html
         return html
           .replaceAll('content="/og-image.png"', `content="${site}/og-image.png"`)

@@ -45,7 +45,7 @@ async function request(path, options = {}, timeoutMs = 60000, slowAfter = 4000) 
   } catch (e) {
     if (e instanceof ApiError) throw e
     if (e.name === 'AbortError') throw new ApiError('The server took too long to answer.', 0)
-    throw new ApiError('Cannot reach the backend. Is it running on port 8000?', 0)
+    throw new ApiError((BASE ? 'Cannot reach the MediScan server right now. Please try again in a moment.' : 'Cannot reach the backend. Is it running on port 8000?'), 0)
   } finally {
     clearTimeout(timer)
     done()
@@ -64,7 +64,7 @@ async function streamText(path, payload, onDelta, timeoutMs = 45000) {
     })
   } catch (e) {
     clearTimeout(timer)
-    throw new ApiError(e.name === 'AbortError' ? 'The server took too long to answer.' : 'Cannot reach the backend. Is it running on port 8000?', 0)
+    throw new ApiError(e.name === 'AbortError' ? 'The server took too long to answer.' : (BASE ? 'Cannot reach the MediScan server right now. Please try again in a moment.' : 'Cannot reach the backend. Is it running on port 8000?'), 0)
   } finally {
     slowDone()
   }
