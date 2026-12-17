@@ -4,7 +4,7 @@
 
 **Explainable AI for two organs in one 3D web app.** Upload a liver blood report or a knee X-ray and get the result, *why* the model decided it, a plain-language explanation and a printable report.
 
-> **Live demo:** *coming soon* · Research and learning project, **not a medical device and not medical advice.**
+> **Live demo:** https://mediscan-ai-theta-bay.vercel.app · Research and learning project, **not a medical device and not medical advice.**
 
 ---
 
