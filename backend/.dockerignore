@@ -1,0 +1,6 @@
+.env
+.env.*
+**/__pycache__
+**/*.pyc
+artifacts/knee/*.onnx
+artifacts/knee/onnx_check.json

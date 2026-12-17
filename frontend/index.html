@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8ece4" />
+    <title>MediScan AI — Liver & Knee Diagnostics</title>
+    <meta name="description" content="Research demo: AI analysis of liver blood panels and knee X-rays, with explanations. By Setty Bhavithav." />
+
+    <!-- link previews (LinkedIn, WhatsApp, X). After deploying, set SITE_URL below to the real address. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MediScan AI" />
+    <meta property="og:title" content="MediScan AI: liver &amp; knee diagnostics with explainable AI" />
+    <meta property="og:description" content="Upload a blood report or a knee X-ray and get the result, why the model decided it, and a plain-language explanation. Liver ML 99.56% · Knee DL 95.17%." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MediScan AI: liver and knee diagnostics with explainable AI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MediScan AI: liver &amp; knee diagnostics with explainable AI" />
+    <meta name="twitter:description" content="AI analysis of liver blood tests and knee X-rays, with explanations." />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <!-- start downloading the 3D models while the JavaScript loads -->
+    <link rel="preload" href="/models/skin.glb" as="fetch" type="model/gltf-binary" crossorigin="anonymous" />
+    <link rel="preload" href="/models/liver.glb" as="fetch" type="model/gltf-binary" crossorigin="anonymous" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

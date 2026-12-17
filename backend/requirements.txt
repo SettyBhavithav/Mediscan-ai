@@ -1,0 +1,25 @@
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2
+
+# Liver model
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# Lab-report reading (liver)
+rapidocr_onnxruntime
+pypdf
+pypdfium2
+
+# Knee model (install torch with CUDA first, see README)
+torch
+torchvision
+timm
+pillow
+
+python-dotenv

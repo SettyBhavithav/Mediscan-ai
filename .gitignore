@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/artifacts/
+*.pth
+*.onnx
+_to_delete/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
